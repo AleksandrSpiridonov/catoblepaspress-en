@@ -14,7 +14,9 @@ tags:
 ![Marusya Navka](https://media.catoblepaspress.ru/authors/bellyinbelly/portrait.webp)
 
 ## About the author
-Marusya Navka (2001, Saint Petersburg) is a poet, punk, and musician. Author of the long poem “Dog Mole.” Laureate of [[voxcatoblepae|Vox Catoblepae]] 2025.
+Marusya Navka (2001, Saint Petersburg) is a poet, punk, and musician. Author of the long poem “Dog Mole” and the poetry collection [[biastape|Bias Tape]]. Laureate of [[voxcatoblepae|Vox Catoblepae]] 2025.
+
+*Photograph: [[asp|Alexander Spiridonov Jr.]], 2026*
 
 ### Biography
 > [!Quote]
@@ -31,8 +33,16 @@ Now Marusya actively collaborates with musicians across genres and is working on
 - [Brundelyak of My Heart](https://vk.com/prbrundulyak), 2025
 
 ## Bibliography
+- [[biastape|Bias Tape]]. Saint Petersburg: Catoblepas, 2026
 - Long poem “Dog Mole,” self-published, 2025
+## Interviews
+- [Marusya Navka. Pieces of Reality](https://telegra.ph/MARUSYA-NAVKA-KUSOCHKI-REALNOSTI-11-30), [Forest Authors](https://t.me/lesnieavtory), November 2026
+- [[interviews/marusya-navka-kosaya-beyka|On Bias Tape, poetry, music, and theatre]], Catoblepas, August 2026
+## Poetry
+- [Waves](https://waves.rs/authors/212)
+- [Polutona](https://polutona.ru/?show=marusya_navka)
 ## Music
+- Indie-pop group “bobok”, anti-folk / weird pop album [Thank You, Maria](https://zvonko.link/eto), 2026
 - Indie-pop group “bobok”, album [Thank You, Maria](https://zvonko.link/spasibomaria), 2026.
 ## Theatre
 - [Signa](https://signa.dk/projects_pid=111178.html) — [Playthings](https://oteatre.info/signa-zapiski-iz-vosmogo-doma/), 2019
