@@ -9,9 +9,11 @@ description: A. Sergeev Film Club
 
 ## Next Meeting
 
-**Chris Marker, _Sans Soleil_ (1983)** — 28 September 2026, 19:00 Moscow time.
+**Aleksandr Sokurov, _Russian Ark_ (2002)** — 19 December 2026, 19:00 Moscow time.
 
-Watch the film beforehand; the meeting is for discussion. Selected by Liza. To participate, [join the club’s Telegram chat](https://t.me/+coc8Um88bvExZDdi).
+Countries: Russia, Germany.
+
+Watch the film beforehand; the meeting is for discussion. Selected by [[authors/xeniaspiridonova|Ksenia Spiridonova]]. To participate, [join the club’s Telegram chat](https://t.me/+coc8Um88bvExZDdi).
 
 ## Rules
 
@@ -23,7 +25,11 @@ Watch the film beforehand; the meeting is for discussion. Selected by Liza. To p
 
 | No. | Film                                                       | Director                           | Country                                | Discussion | Selected by                              |
 | --: | ---------------------------------------------------------- | ---------------------------------- | -------------------------------------- | ---------- | ---------------------------------------- |
-|  43 | _Sans Soleil_, 1983                                        | Chris Marker                       | France                                 | 2026-09-28 | [[ylisse\|Elizaveta Kaluzhskaya]]        |
+| 47 | Russian Ark, 2002 | Aleksandr Sokurov | Russia, Germany | 2026-12-19 | [[xeniaspiridonova\|Ksenia Spiridonova]] |
+| 46 | Eternity and a Day, 1998 | Theodoros Angelopoulos | Greece, France, Germany, Italy | 2026-12-05 | [[asp\|Aleksandr Spiridonov Jr.]] |
+| 45 | Fitzcarraldo, 1982 | Werner Herzog | West Germany, Peru | 2026-11-21 | [[evglebedev\|Evgeny Lebedev]] |
+| 44 | La Jetée, 1962 | Chris Marker | France | 2026-10-24 | Anna G. |
+|  43 | _Sans Soleil_, 1983                                        | Chris Marker                       | France                                 | 2026-10-10 | [[ylisse\|Elizaveta Kaluzhskaya]]        |
 |  42 | _The Spirit of the Beehive_, 1973                          | Víctor Erice                       | Spain                                  | 2026-08-24 | [[xeniaspiridonova\|Ksenia Spiridonova]] |
 |  41 | [[publications/translations/limite/index\|_Limite_]], 1931 | Mário Peixoto                      | Brazil                                 | 2026-08-10 | [[asp\|Aleksandr Spiridonov Jr.]]        |
 |  40 | _Daisies_, 1966                                            | Věra Chytilová                     | Czechoslovakia                         | 2026-07-27 | Anna                                     |

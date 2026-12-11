@@ -14,12 +14,9 @@ Catoblepas is an independent press for contemporary poetry, a stochastic journal
 
 > [!abstract] Now at Catoblepas
 >
-> - **[[publications/reports/kosaya-beyka-presentation|sewn — a report on the Bias Tape launch]]** — Photographs, video, and guests’ impressions from the gathering at F5 on 24 September 2026.
-> - <strong><a href="./published/biastape#order" class="internal">Order Marusya Navka’s <em>Bias Tape</em></a></strong> — the pre-order is complete and the book is going to press
-> - <strong><a href="./interviews/marusya-navka-kosaya-beyka" class="internal">Watch or read our interview with Marusya Navka</a></strong> — about <em>Bias Tape</em>, poetry, music, and theatre
-> - <strong><a href="./journal/" class="internal">Read the stochastic journal</a></strong> — poetry, prose, essays, visual art, cinema, and music
-> - <strong><a href="./projects/filmclub" class="internal">Discuss Chris Marker’s <em>Sans Soleil</em> at the Film Club on 28 September 2026</a></strong> — online at 19:00 Moscow time
-> - <strong><a href="./projects/bookclub" class="internal">Discuss Julian Barnes’s <em>Flaubert’s Parrot</em> at the Book Club on 3 October 2026</a></strong> — online at 19:00 Moscow time
+> - **[[published/angst-und-anwesenheit#Preliminary request|Pre-order Yuri Olenev’s Angst und Anwesenheit]]** — a first poetry collection in print and digital formats. We are collecting preliminary requests.
+> - **[[projects/filmclub|Discuss Russian Ark]]** — an online Film Club meeting on 19 December 2026.
+> - **[[projects/bookclub|Discuss Vikenty Veresaev’s Notes of a Doctor at the Book Club on 20 December 2026]]** — online at 19:00 Moscow time.
 
 ## What We Do
 

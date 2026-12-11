@@ -9,6 +9,7 @@ status: Available to order
 formats:
   - Print book
   - PDF
+  - EPUB
 cover: "https://en.catoblepaspress.ru/images/biastape.webp"
 ---
 

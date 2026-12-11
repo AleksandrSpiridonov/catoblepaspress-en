@@ -94,6 +94,10 @@ Be generous and sparing with them too
 And you will strike people’s hearts  
 With pearls of your ideas  
 
+## Books
+
+- [[published/angst-und-anwesenheit|Angst und Anwesenheit]] — A first poetry collection. Forthcoming in print and digital formats.
+
 ## Journal participation
 - [[№ 1 (1)|Issue № 1 (1)]]
 - [[№ 13 (6)|Issue № 13 (6)]]

@@ -9,9 +9,11 @@ description: Evgeny Lebedev Book Club
 
 ## Next Meeting
 
-**Julian Barnes, _Flaubert’s Parrot_ (1984)** — 3 October 2026, 19:00 Moscow time.
+**Vikenty Veresaev, _Notes of a Doctor_ (1901)** — 20 December 2026, 19:00 Moscow time.
 
-Selected by [[evglebedev|Evgeny Lebedev]]. To join the discussion, [join the club’s Telegram chat](https://t.me/+ZtCZ5Fj9EQA4NWUy).
+First published in the journal _Mir Bozhiy_, Saint Petersburg, 1901.
+
+Selected by [[asp|Aleksandr Spiridonov Jr.]]. To participate, [join the club’s Telegram chat](https://t.me/+ZtCZ5Fj9EQA4NWUy).
 
 ## Rules
 
@@ -23,7 +25,9 @@ Selected by [[evglebedev|Evgeny Lebedev]]. To join the discussion, [join the clu
 
 | No. | Title                                            | Author                     | First edition                                                   | Discussion | Selected by                              |
 | --: | ------------------------------------------------ | -------------------------- | --------------------------------------------------------------- | ---------- | ---------------------------------------- |
-|  27 | _Flaubert’s Parrot_                              | Julian Barnes              | England: Jonathan Cape, 1984                                    | 2026-10-03 | [[evglebedev\|Evgeny Lebedev]]           |
+| 29 | Notes of a Doctor | Vikenty Veresaev | Saint Petersburg: Mir Bozhiy, 1901 | 2026-12-20 | [[asp\|Aleksandr Spiridonov Jr.]] |
+| 28 | A Leap into the Unknown | Leo Perutz | Vienna: Paul Zsolnay Verlag, 1918 | 2026-11-15 | Darya S. |
+|  27 | _Flaubert’s Parrot_                              | Julian Barnes              | England: Jonathan Cape, 1984                                    | 2026-10-11 | [[evglebedev\|Evgeny Lebedev]]           |
 |  26 | _The Wanderer_                                   | Alexander Veltman          | Russia: _Moskovskii Telegraf_, 1832                             | 2026-08-29 | Filipp Dvornik                           |
 |  25 | _The Sea-Wolf_                                   | Jack London                | US: Macmillan, 1904                                             | 2026-07-25 | [[ylisse\|Elizaveta Kaluzhskaya]]        |
 |  24 | _The Mysterious Flame of Queen Loana_            | Umberto Eco                | Italy: Bompiani, 2004                                           | 2026-06-20 | [[asp\|Aleksandr Spiridonov Jr.]]        |
