@@ -8,13 +8,13 @@ aliases:
 
 ## Books
 
-### [[angst-und-anwesenheit|Angst und Anwesenheit — Yuri Olenev]]
+### [[published/angst-und-anwesenheit|Angst und Anwesenheit — Yuri Olenev]]
 
 A first poetry collection. Forthcoming in print and digital formats.
 
 ![Angst und Anwesenheit](https://media.catoblepaspress.ru/books/angst-und-anwesenheit/cover.webp)
 
-**[[angst-und-anwesenheit#Preliminary request|Leave a preliminary request →]]**
+**[[published/angst-und-anwesenheit#Preliminary request|Leave a preliminary request →]]**
 
 ### [[new-ideas-in-art|New Ideas in Visual Art — Evgeny Medvedev]]
 
