@@ -12,7 +12,7 @@ aliases:
 
 A first poetry collection. Forthcoming in print and digital formats.
 
-![Angst und Anwesenheit](https://media.catoblepaspress.ru/books/angst-und-anwesenheit/cover.webp)
+<img src="https://media.catoblepaspress.ru/books/angst-und-anwesenheit/cover.webp" alt="Angst und Anwesenheit" width="420" style="max-width: 100%; height: auto;" loading="lazy">
 
 **[[published/angst-und-anwesenheit#Preliminary request|Leave a preliminary request →]]**
 
